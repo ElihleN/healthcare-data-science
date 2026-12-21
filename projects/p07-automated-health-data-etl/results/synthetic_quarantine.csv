@@ -1,0 +1,3 @@
+facility_id,region_code,period,indicator_code,reported_count,source_revision,data_classification,error_codes
+SYN_FAC_001,HHOHHO,2023-01,SYN_OPD_VISITS,-3,1,SYNTHETIC,INVALID_COUNT
+SYN_FAC_001,HHOHHO,2023-01,SYN_ANC1_VISITS,37,1,SYNTHETIC,DUPLICATE_BUSINESS_KEY
